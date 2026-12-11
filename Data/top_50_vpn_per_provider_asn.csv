@@ -1,279 +1,296 @@
-Provider,ASN,Org,Role,Country
-AdGuard VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-AdGuard VPN,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-AdGuard VPN,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-AdGuard VPN,20940,Akamai International B.V. / Edge Hosting,Upstream / Hosting,NL
-AdGuard VPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-AdGuard VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-AdGuard VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-AirVPN,200001,AirVPN / Paolo Brini,Owned / Core,IT
-AirVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-AirVPN,16276,OVH SAS,Upstream / Hosting,FR
-AirVPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-AirVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-AirVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-AirVPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-AirVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Amnezia VPN,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-Amnezia VPN,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-Amnezia VPN,24940,Hetzner Online GmbH (Self-Hosted / Free),Upstream / Hosting,DE
-Apple Private Relay,714,Apple Inc.,Owned / Ingress,US
-Apple Private Relay,13335,"Cloudflare, Inc. (Egress Partner)",Upstream / Partner,US
-Apple Private Relay,20940,Akamai International B.V. (Egress Partner),Upstream / Partner,NL
-Apple Private Relay,54113,"Fastly, Inc. (Egress Partner)",Upstream / Partner,US
-AstrillVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-AstrillVPN,13213,UK2 Infrastructure / Astrill Systems,Upstream / Hosting,GB
-AstrillVPN,16276,OVH SAS,Upstream / Hosting,FR
-AstrillVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-AstrillVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-AstrillVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Avast Premium VPN,198605,Avast Software s.r.o. (Gen Digital),Owned / Core,CZ
-Avast Premium VPN,207137,Privax Limited (Gen Digital),Owned / Shared Group,GB
-Avast Premium VPN,398101,Aura / Pango Group,Upstream / Partner,US
-Avast Premium VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Avast Premium VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Avast Premium VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-AzireVPN,206019,Netprotect / AzireVPN AB,Owned / Core,SE
-AzireVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-AzireVPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-AzireVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Bitdefender VPN,398101,Aura / Pango Group (Hotspot Shield Infra),Upstream / Partner,US
-Bitdefender VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Bitdefender VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Bitdefender VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Bitdefender VPN,396356,Maxihost Ltda / Latitude.sh,Upstream / Hosting,BR
-Brave VPN,136787,Guardian Firewall / PacketHub Partner,Upstream / Partner,US
-Brave VPN,141039,PacketHub S.A.,Upstream / Partner,PA
-Brave VPN,147049,PacketHub S.A.,Upstream / Partner,PA
-Brave VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Brave VPN,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-Brave VPN,16509,"Amazon.com, Inc. (AWS)",Upstream / Cloud,US
-CactusVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-CactusVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-CactusVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Cloudflare WARP,13335,"Cloudflare, Inc.",Owned / Core,US
-Cloudflare WARP,209242,"Cloudflare London, LLC (WARP Egress)",Owned / Core,GB
-cryptostorm,9009,M247 Europe SRL,Upstream / Hosting,RO
-cryptostorm,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-cryptostorm,53667,FranTech Solutions (BuyVM),Upstream / Hosting,US
-CyberGhost,51396,CyberGhost S.R.L.,Owned / Core,RO
-CyberGhost,9009,M247 Europe SRL,Upstream / Hosting,RO
-CyberGhost,42708,GleSYS AB,Upstream / Hosting,SE
-CyberGhost,60068,Datacamp Limited,Upstream / Hosting,GB
-CyberGhost,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-CyberGhost,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-CyberGhost,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-DuckDuckGo VPN,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-DuckDuckGo VPN,16509,"Amazon.com, Inc. (AWS)",Upstream / Cloud,US
-ExpressVPN,394711,Express VPN International Ltd.,Owned / Core,VG
-ExpressVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-ExpressVPN,16276,OVH SAS,Upstream / Hosting,FR
-ExpressVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-ExpressVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-ExpressVPN,62240,Clouvider Limited,Upstream / Hosting,GB
-ExpressVPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-ExpressVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-ExpressVPN,396356,Maxihost Ltda / Latitude.sh,Upstream / Hosting,BR
-Geph,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-Geph,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-Geph,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-hide.me,47846,eVenture Limited,Owned / Core,MY
-hide.me,9009,M247 Europe SRL,Upstream / Hosting,RO
-hide.me,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-hide.me,60068,Datacamp Limited,Upstream / Hosting,GB
-hide.me,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-hide.me,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-hide.me,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-HideMyAss (HMA),207137,Privax Limited (Gen Digital),Owned / Core,GB
-HideMyAss (HMA),198605,Avast Software s.r.o. (Gen Digital),Owned / Shared Group,CZ
-HideMyAss (HMA),9009,M247 Europe SRL,Upstream / Hosting,RO
-HideMyAss (HMA),60068,Datacamp Limited,Upstream / Hosting,GB
-HideMyAss (HMA),212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Hotspot Shield,398101,Aura / Pango Group,Owned / Core,US
-Hotspot Shield,9009,M247 Europe SRL,Upstream / Hosting,RO
-Hotspot Shield,51852,Private Layer INC,Upstream / Hosting,PA
-Hotspot Shield,60068,Datacamp Limited,Upstream / Hosting,GB
-Hotspot Shield,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Hotspot Shield,396356,Maxihost Ltda / Latitude.sh,Upstream / Hosting,BR
-IPVanish,33438,StackPath / Highwinds Network Group,Owned / Legacy Core,US
-IPVanish,9009,M247 Europe SRL,Upstream / Hosting,RO
-IPVanish,46562,Performive LLC,Upstream / Hosting,US
-IPVanish,60068,Datacamp Limited,Upstream / Hosting,GB
-IPVanish,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-IPVanish,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-IPVanish,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-IVPN,204915,IVPN Limited / Privatus Limited,Owned / Core,GI
-IVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-IVPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-IVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-IVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-IVPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-IVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-KeepSolid VPN Unlimited,207713,KeepSolid Inc.,Owned / Core,US
-KeepSolid VPN Unlimited,9009,M247 Europe SRL,Upstream / Hosting,RO
-KeepSolid VPN Unlimited,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Malwarebytes VPN,39351,31173 Services AB (Mullvad Partner),Upstream / Partner,SE
-Malwarebytes VPN,198093,Mullvad VPN AB (Mullvad Partner),Upstream / Partner,SE
-Malwarebytes VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Malwarebytes VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Malwarebytes VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-MEGA VPN,209372,Mega Limited,Owned / Core,NZ
-MEGA VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-MEGA VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-MEGA VPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-MEGA VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Mozilla VPN,39351,31173 Services AB (Mullvad Partner),Upstream / Partner,SE
-Mozilla VPN,198093,Mullvad VPN AB (Mullvad Partner),Upstream / Partner,SE
-Mozilla VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Mozilla VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Mozilla VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Mullvad VPN,39351,31173 Services AB,Owned / Core,SE
-Mullvad VPN,198093,Mullvad VPN AB,Owned / Core,SE
-Mullvad VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Mullvad VPN,16276,OVH SAS,Upstream / Hosting,FR
-Mullvad VPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-Mullvad VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Mullvad VPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-Mullvad VPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-Mullvad VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Mysterium VPN,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-Mysterium VPN,16276,OVH SAS,Upstream / Hosting,FR
-Mysterium VPN,24940,Hetzner Online GmbH (Node Infrastructure),Upstream / Hosting,DE
-NordVPN,136787,TEFINCOM S.A. / PacketHub S.A.,Owned / Core,PA
-NordVPN,141039,PacketHub S.A.,Owned / Core,PA
-NordVPN,147049,PacketHub S.A.,Owned / Core,PA
-NordVPN,207137,PacketHub S.A. / Tefincom,Owned / Core,PA
-NordVPN,209854,Surfshark Ltd / Nord Security Infrastructure,Owned / Shared Group,VG
-NordVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-NordVPN,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-NordVPN,16276,OVH SAS,Upstream / Hosting,FR
-NordVPN,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-NordVPN,51747,Internet Vikings International AB,Upstream / Hosting,SE
-NordVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-NordVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-NordVPN,62240,Clouvider Limited,Upstream / Hosting,GB
-NordVPN,62874,Web2Objects LLC,Upstream / Hosting,US
-NordVPN,64249,Charles River Operation,Upstream / Hosting,US
-NordVPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-NordVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Norton VPN,198605,Avast Software s.r.o. (Gen Digital),Owned / Shared Group,CZ
-Norton VPN,207137,Privax Limited (Gen Digital),Owned / Shared Group,GB
-Norton VPN,398101,Aura / Pango Group,Upstream / Partner,US
-Norton VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Norton VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Norton VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Nym VPN,211252,Nym Technologies SA,Owned / Core,CH
-Nym VPN,16276,OVH SAS,Upstream / Hosting,FR
-Nym VPN,24940,Hetzner Online GmbH (Mixnet Nodes),Upstream / Hosting,DE
-Opera VPN,39832,Opera Norway AS,Owned / Core,NO
-Opera VPN,136787,PacketHub S.A. (Opera VPN Pro Partner),Upstream / Partner,PA
-Opera VPN,209854,Surfshark Ltd (Opera VPN Pro Partner),Upstream / Partner,VG
-Opera VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Opera VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Opera VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Orbot,16276,OVH SAS (Tor Exit Relays),Upstream / Transit,FR
-Orbot,24940,Hetzner Online GmbH (Tor Exit Relays),Upstream / Transit,DE
-Orbot,60729,Foundation for Applied Privacy (Tor),Upstream / Transit,AT
-OVPN,201011,OVPN Integritet AB,Owned / Core,SE
-OVPN,398101,Pango Group (Parent Infrastructure),Owned / Shared Group,US
-OVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-OVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-OVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-PrivadoVPN,210644,Privado Networks AG,Owned / Core,CH
-PrivadoVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-PrivadoVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-PrivadoVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-PrivadoVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Private Internet Access (PIA),206092,"Private Internet Access, Inc. (Kape)",Owned / Core,US
-Private Internet Access (PIA),9009,M247 Europe SRL,Upstream / Hosting,RO
-Private Internet Access (PIA),24940,Hetzner Online GmbH,Upstream / Hosting,DE
-Private Internet Access (PIA),46562,Performive LLC,Upstream / Hosting,US
-Private Internet Access (PIA),60068,Datacamp Limited,Upstream / Hosting,GB
-Private Internet Access (PIA),60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-Private Internet Access (PIA),137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-Private Internet Access (PIA),212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-PrivateVPN,206092,PrivateVPN Global AB,Upstream / Shared Group,SE
-PrivateVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-PrivateVPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-PrivateVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-PrivateVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Proton VPN,62371,Proton AG,Owned / Core,CH
-Proton VPN,199218,Proton AG,Owned / Core,CH
-Proton VPN,209103,Proton AG,Owned / Core,CH
-Proton VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Proton VPN,16276,OVH SAS,Upstream / Hosting,FR
-Proton VPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-Proton VPN,60068,Datacamp Limited,Upstream / Hosting,GB
-Proton VPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-Proton VPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-Proton VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Psiphon,52000,Psiphon Inc.,Owned / Core,CA
-Psiphon,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-Psiphon,16509,"Amazon.com, Inc. (AWS)",Upstream / Cloud,US
-PureVPN,206264,GZ Systems Limited,Owned / Core,VG
-PureVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-PureVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-PureVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-PureVPN,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-PureVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-RiseupVPN,16652,Riseup Networks,Owned / Core,US
-RiseupVPN,32613,Riseup Networks,Owned / Core,US
-RiseupVPN,16276,OVH SAS,Upstream / Hosting,FR
-RiseupVPN,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-StrongVPN,33438,"Strong Technology, LLC / StackPath",Owned / Legacy Core,US
-StrongVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-StrongVPN,46562,Performive LLC,Upstream / Hosting,US
-StrongVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-StrongVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Surfshark,209854,Surfshark Ltd,Owned / Core,VG
-Surfshark,136787,PacketHub S.A. (Nord Security),Owned / Shared Group,PA
-Surfshark,141039,PacketHub S.A. (Nord Security),Owned / Shared Group,PA
-Surfshark,147049,PacketHub S.A. (Nord Security),Owned / Shared Group,PA
-Surfshark,207137,PacketHub S.A. (Nord Security),Owned / Shared Group,PA
-Surfshark,9009,M247 Europe SRL,Upstream / Hosting,RO
-Surfshark,16276,OVH SAS,Upstream / Hosting,FR
-Surfshark,60068,Datacamp Limited,Upstream / Hosting,GB
-Surfshark,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-Surfshark,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-Surfshark,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-Tailscale,20473,"The Constant Company, LLC (Vultr DERP)",Upstream / Hosting,US
-Tailscale,14061,"DigitalOcean, LLC (DERP Relays)",Upstream / Cloud,US
-Tailscale,16509,"Amazon.com, Inc. (AWS DERP Relays)",Upstream / Cloud,US
-TorGuard,9009,M247 Europe SRL,Upstream / Hosting,RO
-TorGuard,16276,OVH SAS,Upstream / Hosting,FR
-TorGuard,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-TorGuard,60068,Datacamp Limited,Upstream / Hosting,GB
-TorGuard,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-TorGuard,62240,Clouvider Limited / VPNetworks LLC,Upstream / Hosting,GB
-TorGuard,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-TunnelBear,394695,TunnelBear LLC,Owned / Core,CA
-TunnelBear,9009,M247 Europe SRL,Upstream / Hosting,RO
-TunnelBear,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-TunnelBear,60068,Datacamp Limited,Upstream / Hosting,GB
-TunnelBear,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-TunnelBear,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-TunnelBear,16509,"Amazon.com, Inc. (AWS)",Upstream / Cloud,US
-Urban VPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-Urban VPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-VeePN,9009,M247 Europe SRL,Upstream / Hosting,RO
-VeePN,60068,Datacamp Limited,Upstream / Hosting,GB
-VeePN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-VyprVPN,53667,"Golden Frog, GmbH / FranTech",Owned / Core,CH
-VyprVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-VyprVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-VyprVPN,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-VyprVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-VyprVPN,36351,SoftLayer Technologies Inc. (IBM Cloud),Upstream / Cloud,US
-Windscribe,206924,Windscribe Limited,Owned / Core,CA
-Windscribe,9009,M247 Europe SRL,Upstream / Hosting,RO
-Windscribe,14061,"DigitalOcean, LLC",Upstream / Hosting,US
-Windscribe,16276,OVH SAS,Upstream / Hosting,FR
-Windscribe,20473,"The Constant Company, LLC (Vultr)",Upstream / Hosting,US
-Windscribe,24940,Hetzner Online GmbH,Upstream / Hosting,DE
-Windscribe,60068,Datacamp Limited,Upstream / Hosting,GB
-Windscribe,60781,Leaseweb Netherlands B.V.,Upstream / Hosting,NL
-Windscribe,137409,GSL Networks Pty LTD,Upstream / Hosting,AU
-Windscribe,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
-ZoogVPN,9009,M247 Europe SRL,Upstream / Hosting,RO
-ZoogVPN,60068,Datacamp Limited,Upstream / Hosting,GB
-ZoogVPN,212238,Datacamp Limited (CDNEXT),Upstream / Hosting,GB
+ASN,Org,IPs,Providers,Names
+212238,CDNEXT,"5,225",22,"Astrill, CactusVPN, CyberGhost, ExpressVPN, Hide.me, Hotspotshield, IPVanish, IVPN, Ivacy, Mullvad, NordVPN, Ovpn, Private Internet Access, ProtonVPN, Purevpn, Smartdnsproxy, StrongVPN, Surfshark, VPNSecure, WLVPN, Windscribe, Zoogvpn"
+9009,M247,"4,861",50,"AirVPN, Anonine, BoxPN, Bulletvpn, CactusVPN, Cryptostorm, CyberGhost, EasyHideIP, ExpressVPN, FastestVPN, FlowVPN, Froot, Getflix, GhostPath, Goosevpn, Hide.me, Hotspotshield, IPVanish, IVPN, Ivacy, KeepSolid VPN Unlimited, KevinVPN, Le VPN, Mullvad, NordVPN, Ovpn, PhantomPeer, Privado, Private Internet Access, PrivateVPN, ProtonVPN, Purevpn, Safervpn, Slickvpn, Slickvpncore, Smartdnsproxy, StrongVPN, Surfshark, Tor, TorGuard, Trust.Zone, TunnelBear, VPN.ac, VPNUK, Vpnarea, Vpntunnel, WLVPN, Windscribe, Zoogvpn, uVPN"
+62651,NETPROTECT-62651,"3,011",3,"IPVanish, StrongVPN, WLVPN"
+62240,CLOUVIDER Clouvider - Global ASN,"2,305",12,"Astrill, ExpressVPN, GhostPath, Hide.me, IPVanish, KevinVPN, NordVPN, Private Internet Access, StrongVPN, Surfshark, WLVPN, Windscribe"
+60068,CDN77 _,"1,217",18,"AzireVPN, CyberGhost, ExpressVPN, Getflix, Hide.me, Hotspotshield, IVPN, Mullvad, NetShade, NordVPN, Private Internet Access, PrivateVPN, ProtonVPN, Riseup VPN, Smartdnsproxy, Surfshark, Trust.Zone, Windscribe"
+137409,GSLNETWORKS-AS-AP GSL Networks Pty LTD,"1,098",11,"Bulletvpn, CyberGhost, ExpressVPN, IPVanish, Ivacy, NordVPN, Private Internet Access, ProtonVPN, Purevpn, WLVPN, Windscribe"
+25369,BANDWIDTH-AS,665,8,"FlowVPN, IPVanish, NordVPN, PrivateVPN, ProtonVPN, Purevpn, Surfshark, WLVPN"
+49453,GLOBALLAYER,624,3,"AirVPN, NordVPN, Surfshark"
+11878,TZULO,599,6,"AirVPN, AzireVPN, CCrypto VPN, IVPN, Mullvad, Windscribe"
+140952,"STL-AS-AP Strong Technology, LLC",562,3,"IPVanish, StrongVPN, WLVPN"
+174,COGENT-174,476,10,"Astrill, Bulletvpn, CyberGhost, GhostPath, IPVanish, KeepSolid VPN Unlimited, Private Internet Access, Slickvpn, StrongVPN, WLVPN"
+22781,STRTEC,408,3,"IPVanish, StrongVPN, WLVPN"
+21859,ZEN-ECN,295,10,"ExpressVPN, Hide.me, IPVanish, Mullvad, Private Internet Access, PrivateVPN, Tor, TunnelBear, WLVPN, Windscribe"
+39287,ABSTRACT,244,2,"Njalla, Tor"
+32489,AMANAHA-NEW,233,14,"AirVPN, Anonvpn, BTGuard, Getflix, IVPN, KeepSolid VPN Unlimited, Ovpn, ProtonVPN, Proxpn, Smartdnsproxy, Tor, TorGuard, Trust.Zone, VPN.ac"
+396356,LATITUDE-SH,222,15,"CactusVPN, ExpressVPN, Hotspotshield, IPVanish, Ivacy, NordVPN, Private Internet Access, ProtonVPN, Purevpn, StrongVPN, Surfshark, TunnelBear, WLVPN, Windscribe, Zoogvpn"
+203020,HOSTROYALE,192,14,"Cryptostorm, IPVanish, IVPN, Ivacy, Mullvad, NordVPN, Privado, ProtonVPN, Purevpn, StrongVPN, Surfshark, SwitchVPN, TorGuard, WLVPN"
+14061,DIGITALOCEAN-ASN,189,18,"Getflix, GhostPath, Goosevpn, KeepSolid VPN Unlimited, OysterVPN, PhantomPeer, PrivateVPN, Ra4w, Safervpn, Slickvpn, Smartdnsproxy, Surfshark, Tor, TorGuard, Trust.Zone, TunnelBear, Vpnarea, uVPN"
+42708,GLESYS glesys.com,186,20,"Anonine, Bulletvpn, CactusVPN, CyberGhost, EasyHideIP, ExpressVPN, FlowVPN, Froot, Getflix, GhostPath, IVPN, Le VPN, Ovpn, PhantomPeer, Private Internet Access, Slickvpn, Slickvpncore, Smartdnsproxy, Vpnarea, Vpntunnel"
+136258,"ONEPROVIDER-AS BrainStorm Network, Inc",175,14,"AnonymousVPN, Bulletvpn, CactusVPN, FastestVPN, FlowVPN, KeepSolid VPN Unlimited, OysterVPN, Safervpn, TorGuard, TunnelBear, VPNSecure, VPNUK, Vpnarea, Zoogvpn"
+46844,SHARKTECH,170,4,"Astrill, IPVanish, StrongVPN, WLVPN"
+136557,HOST-AS-AP Host Universal Pty Ltd,170,12,"Anonine, AzireVPN, BoxPN, EasyHideIP, Ivacy, Mullvad, NordVPN, PrivateVPN, ProtonVPN, Surfshark, Vpnarea, Vpntunnel"
+36352,AS-COLOCROSSING,168,17,"Astrill, GhostPath, IPVanish, IVPN, Ivacy, PrivateVPN, Purevpn, Slickvpn, Slickvpncore, Surfshark, SwitchVPN, Tor, TorGuard, TunnelBear, VPN.ac, WLVPN, Windscribe"
+16276,OVH,148,26,"Anonine, BoxPN, Bulletvpn, CCrypto VPN, CactusVPN, EasyHideIP, FlowVPN, Freevpn, Froot, GhostPath, HideIPVPN, KeepSolid VPN Unlimited, NetShade, Ra4w, Slickvpn, SwitchVPN, Tor, VPN.ac, VPNSecure, Vpnbook, Vpnfacile, Vpntunnel, WorkingVPN, WorldVPN, Zoogvpn, uVPN"
+20473,AS-VULTR,140,18,"BTGuard, FlowVPN, Getflix, IVPN, KeepSolid VPN Unlimited, Proxpn, Ra4w, Safervpn, Slickvpn, Smartdnsproxy, SwitchVPN, Tor, TorGuard, TunnelBear, VPNUK, Vpnarea, Zoogvpn, uVPN"
+42831,"UKSERVERS-AS UK Dedicated Servers, Hosting and Co-Location",138,18,"Anonine, Anonvpn, BoxPN, EasyHideIP, ExpressVPN, FlowVPN, GhostPath, IPVanish, KeepSolid VPN Unlimited, Le VPN, NordVPN, Proxpn, Slickvpn, StrongVPN, VPN.ac, VPNUK, Vpntunnel, WLVPN"
+13213,UK2NET-AS,137,17,"Bulletvpn, ExpressVPN, Getflix, GhostPath, Hide.me, HideIPVPN, IPVanish, IVPN, Mullvad, Slickvpn, Slickvpncore, TorGuard, TunnelBear, VPN.ac, Vpnarea, WLVPN, Windscribe"
+206804,ESTNOC-GLOBAL,136,12,"AirVPN, CyberGhost, ExpressVPN, IPVanish, IVPN, Private Internet Access, ProtonVPN, StrongVPN, Tor, TorGuard, WLVPN, Windscribe"
+54203,NETPROTECT-SP,126,2,"IPVanish, WLVPN"
+262287,Latitude.sh LTDA,121,11,"Anonine, Astrill, BoxPN, Cryptostorm, EasyHideIP, ExpressVPN, GhostPath, NordVPN, Slickvpn, Windscribe, Zoogvpn"
+206092,SECFIREWALLAS,116,2,"ExpressVPN, Private Internet Access"
+3223,VOXILITY,114,6,"IPVanish, Ivacy, Purevpn, StrongVPN, Vpnht, WLVPN"
+51430,ALTUS,112,13,"AirVPN, Cryptostorm, CyberGhost, IPVanish, NordVPN, Private Internet Access, ProtonVPN, Purevpn, Safervpn, StrongVPN, VPN.ac, WLVPN, Windscribe"
+22363,PHMGMT-AS1,108,2,"Giganews, VyprVPN"
+43350,NFORCE,107,8,"BTGuard, Cryptostorm, IPVanish, ProtonVPN, Smartdnsproxy, VPN.ac, WLVPN, Zoogvpn"
+12876,Online SAS,101,22,"Anonine, AnonymousVPN, BoxPN, Bulletvpn, CactusVPN, Cryptostorm, EasyHideIP, FlowVPN, Freevpn, KeepSolid VPN Unlimited, NordVPN, Ra4w, Riseup VPN, Safervpn, SmartVPN, Tor, Trust.Zone, VPN.ac, VPNSecure, VPNUK, Vpnht, Zoogvpn"
+209847,THE,101,6,"AnonymousVPN, FlowVPN, KeepSolid VPN Unlimited, VPNUK, WorldVPN, Zoogvpn"
+13737,AS-INCX,100,4,"IPVanish, Surfshark, WLVPN, Windscribe"
+53667,PONYNET,97,4,"FlowVPN, Ra4w, Tor, Vpnarea"
+62744,QUINTEX,89,2,"AirVPN, Tor"
+43289,TRABIA,87,17,"Bulletvpn, CyberGhost, ExpressVPN, GhostPath, IPVanish, Ivacy, NordVPN, Private Internet Access, PrivateVPN, Purevpn, Tor, TorGuard, TunnelBear, Vpnarea, WLVPN, Windscribe, Zoogvpn"
+63949,AKAMAI-LINODE-AP Akamai Connected Cloud,83,5,"GhostPath, Slickvpn, Slickvpncore, Tor, TunnelBear"
+42675,OBEHOSTING Obehosting AB,81,3,"AzireVPN, Ovpn, PrivateVPN"
+55286,SERVER-MANIA,80,7,"Astrill, IPVanish, StrongVPN, Tor, TorGuard, WLVPN, Zoogvpn"
+40676,AS40676 - Psychz Networks,76,13,"ExpressVPN, FastestVPN, Hotspotshield, KeepSolid VPN Unlimited, OysterVPN, Ra4w, Smartdnsproxy, Tor, TorGuard, TunnelBear, VPN.ac, Windscribe, Zoogvpn"
+13926,NETPROTECT-PHX,72,3,"IPVanish, StrongVPN, WLVPN"
+6206,NETROUTING-AS,71,3,"AirVPN, AzireVPN, KeepSolid VPN Unlimited"
+24940,HETZNER-AS,70,7,"CactusVPN, GhostPath, HideIPVPN, Ra4w, Slickvpn, WorldVPN, uVPN"
+41564,AS41564,69,7,"Cryptostorm, CyberGhost, ExpressVPN, NordVPN, Private Internet Access, ProtonVPN, Windscribe"
+51765,CREANOVA-AS Oy Creanova Hosting Solutions Ltd.,67,13,"Anonine, BoxPN, EasyHideIP, IPVanish, IVPN, Mullvad, ProtonVPN, Ra4w, TorGuard, TunnelBear, Vpntunnel, WLVPN, Zoogvpn"
+35758,HQSERV_NETWORKS,62,10,"Anonine, BoxPN, EasyHideIP, IVPN, Tor, TorGuard, TunnelBear, Vpntunnel, Windscribe, Zoogvpn"
+58065,PACKETEXCHANGE,61,8,"Cryptostorm, CyberGhost, ExpressVPN, NordVPN, Private Internet Access, ProtonVPN, Surfshark, Windscribe"
+132372,GBNETWORK-AS-AP GB Network Solutions Sdn. Bhd.,59,5,"IPVanish, Ivacy, Purevpn, StrongVPN, WLVPN"
+394256,CLOUDSINGULARITY,59,4,"AirVPN, AzireVPN, IVPN, Mullvad"
+49981,WORLDSTREAM,53,3,"Freevpn, ProtonVPN, Trust.Zone"
+60781,LEASEWEB-NL-AMS-01 Netherlands,53,14,"Anonine, BoxPN, Bulletvpn, CactusVPN, EasyHideIP, HideIPVPN, IVPN, SwitchVPN, Tor, TunnelBear, VPN.ac, Vpnht, Vpntunnel, Zoogvpn"
+133480,INT-5GN-AS-AP 5G NETWORK OPERATIONS PTY LTD,53,8,"AirVPN, GhostPath, PrivateVPN, Slickvpn, TorGuard, Trust.Zone, VPN.ac, Windscribe"
+45671,AS45671-NET-AU Wholesale Services Provider,52,4,"CyberGhost, Getflix, Private Internet Access, Smartdnsproxy"
+63473,HOSTHATCH,52,6,"AnonymousVPN, AzireVPN, FlowVPN, KevinVPN, Ra4w, WorldVPN"
+20278,NEXEON,48,3,"NordVPN, Surfshark, TorGuard"
+20860,IOMART-AS,48,14,"Anonine, BoxPN, CactusVPN, Cryptostorm, FlowVPN, HideIPVPN, KeepSolid VPN Unlimited, Safervpn, Smartdnsproxy, SwitchVPN, Tor, VPN.ac, VPNUK, uVPN"
+46562,PERFORMIVE,48,5,"ProtonVPN, Surfshark, TorGuard, Vpnarea, Windscribe"
+51852,PLI-AS,48,16,"Anonine, BoxPN, Bulletvpn, CactusVPN, Cryptostorm, EasyHideIP, Froot, Getflix, IVPN, Mullvad, Smartdnsproxy, SwitchVPN, Tor, VPN.ac, Vpntunnel, Windscribe"
+63018,DEDICATED,48,4,"AirVPN, AzireVPN, FastestVPN, KeepSolid VPN Unlimited"
+63023,AS-GLOBALTELEHOST,46,10,"Anonine, Astrill, BoxPN, EasyHideIP, HideIPVPN, ProtonVPN, Tor, Vpntunnel, Windscribe, Zoogvpn"
+197706,"KEMINET A datacenter located in TiranaAlbania. Webhosting, Dedicated Servers, VPS, IPv4IPv6 leasing",45,13,"Bulletvpn, CyberGhost, ExpressVPN, IPVanish, Ivacy, Mullvad, Private Internet Access, ProtonVPN, Purevpn, Trust.Zone, Vpnarea, WLVPN, Windscribe"
+43357,OWL Owl Limited,44,2,"AzireVPN, Mullvad"
+45179,SITEHOST-AS-AP SiteHost New Zealand,44,2,"AirVPN, TunnelBear"
+61272,IST-AS,44,6,"CyberGhost, ExpressVPN, Hide.me, Private Internet Access, ProtonVPN, Zoogvpn"
+57169,EDIS-AS-EU,42,11,"Astrill, Bulletvpn, FlowVPN, GhostPath, Le VPN, PhantomPeer, Safervpn, Slickvpn, Smartdnsproxy, SwitchVPN, Vpnarea"
+40861,PARAD-40-ASN,38,2,"Giganews, VyprVPN"
+52048,RIXHOST,38,2,"AirVPN, Windscribe"
+200651,FLOKINET,36,4,"IVPN, Tor, VPN.ac, Windscribe"
+46475,LIMESTONENETWORKS,34,9,"Astrill, ExpressVPN, Hide.me, Ivacy, KeepSolid VPN Unlimited, Private Internet Access, ProtonVPN, Purevpn, TunnelBear"
+207990,HR-CUSTOMER,34,5,"IPVanish, Mullvad, NordVPN, Surfshark, WLVPN"
+56655,GIGAHOST,33,9,"Anonine, BoxPN, Bulletvpn, EasyHideIP, GhostPath, Slickvpn, Tor, TorGuard, Vpnarea"
+58325,BANDWIDTH-ASIA,31,2,"FastestVPN, NordVPN"
+60404,LITESERVER,30,5,"Ra4w, Safervpn, SotaVPN, Tor, Zoogvpn"
+27284,FOURPLEX-ASN,29,2,"KevinVPN, Tor"
+50304,BLIX,29,5,"AzireVPN, Mullvad, PrivateVPN, SwitchVPN, Tor"
+133752,LEASEWEB-APAC-HKG-10 LEASEWEB HONG KONG LIMITED,28,10,"CactusVPN, Hide.me, IVPN, OysterVPN, Proxpn, Safervpn, TunnelBear, VPN.ac, VPNSecure, VPNUK"
+3257,GTT-BACKBONE GTT,27,3,"CyberGhost, NordVPN, Private Internet Access"
+44679,BINBOX-GLOBAL-SERVICES,27,2,"CyberGhost, Tor"
+52423,Data Miners S.A.  Racknation.cr,27,7,"Anonine, BoxPN, EasyHideIP, FlowVPN, IPVanish, Tor, WLVPN"
+46450,PILOT,26,2,"Hotspotshield, KeepSolid VPN Unlimited"
+4766,KIXS-AS-KR Korea Telecom,25,2,"FlowVPN, VPN Gate"
+197540,NETCUP-AS netcup GmbH,25,2,"KeyDrop, Tor"
+32097,WII,24,4,"Astrill, CactusVPN, Slickvpn, VPNUK"
+37684,ANGANI-AS,24,2,"CyberGhost, TunnelBear"
+56630,MELBICOM-EU-AS Melbikomas UAB,24,3,"Ivacy, Purevpn, TunnelBear"
+263812,SONDATECH S.A.S.,24,2,"Tor, Windscribe"
+24961,MYLOC-AS IP Backbone of WIIT AG formerly myLoc managed IT AG,23,9,"Anonine, BoxPN, Cryptostorm, CyberGhost, EasyHideIP, FastestVPN, KeepSolid VPN Unlimited, VPNUK, Zoogvpn"
+53356,FREE RANGE CLOUD,23,2,"KevinVPN, Windscribe"
+4785,XTOM-AS-JP xTom,22,3,"IPVanish, ProtonVPN, WLVPN"
+28753,LEASEWEB-DE-FRA-10,22,6,"Bulletvpn, IVPN, SmartVPN, Tor, VPN.ac, VPNUK"
+30058,FDCSERVERS,22,7,"Anonvpn, Bulletvpn, CactusVPN, GhostPath, KeepSolid VPN Unlimited, Proxpn, Slickvpn"
+204094,I4W,22,3,"CactusVPN, Safervpn, TunnelBear"
+39486,HOSTROYALE,21,3,"Mullvad, NordVPN, Surfshark"
+16509,AMAZON-02,20,4,"FlowVPN, Perimeter81, Ra4w, Slickvpn"
+11831,ESECUREDATA,19,11,"Anonine, BoxPN, EasyHideIP, Froot, KeepSolid VPN Unlimited, PrivateVPN, Trust.Zone, VPN.ac, Vpnarea, Vpntunnel, Zoogvpn"
+138915,KAOPU-HK Kaopu Cloud HK Limited,19,5,"CactusVPN, FlowVPN, Le VPN, OysterVPN, Zoogvpn"
+204957,GREENFLOID-AS,18,3,"AnonymousVPN, Ra4w, WorldVPN"
+29889,FSNET-1,17,5,"Anonine, BoxPN, EasyHideIP, Froot, Vpntunnel"
+45899,VNPT-AS-VN VNPT Corp,17,4,"FlowVPN, KeepSolid VPN Unlimited, VPN Gate, Windscribe"
+50613,THORDC-AS,17,11,"Bulletvpn, GhostPath, Hide.me, IVPN, Le VPN, PrivateVPN, Proxpn, Slickvpn, Tor, TorGuard, Vpnarea"
+205119,TELEKS-,17,5,"CyberGhost, NordVPN, Private Internet Access, Surfshark, Windscribe"
+328364,Host-Africa-AS,17,4,"Bulletvpn, GhostPath, Slickvpn, Tor"
+397373,H4Y-TECHNOLOGIES,17,4,"Cryptostorm, GhostPath, Slickvpn, Windscribe"
+1299,"TWELVE99 Arelion, fka Telia Carrier",16,3,"AnonymousVPN, AzireVPN, PrivateVPN"
+55720,GIGABIT-MY Gigabit Hosting Sdn Bhd,16,4,"AirVPN, IVPN, SwitchVPN, Tor"
+133398,TELE-AS Tele Asia Limited,16,6,"Anonine, BoxPN, CactusVPN, EasyHideIP, SwitchVPN, Vpntunnel"
+202422,GHOST,16,8,"AnonymousVPN, KeepSolid VPN Unlimited, KevinVPN, Le VPN, PrivateVPN, Smartdnsproxy, Tor, uVPN"
+9008,ASN-VO Visual Online S.A. Luxembourg,15,5,"Anonine, BoxPN, EasyHideIP, Tor, Vpntunnel"
+197155,ARTNET,15,6,"Anonine, BoxPN, EasyHideIP, Surfshark, Trust.Zone, Windscribe"
+6698,VIRTUALSYSTEMS,14,8,"Anonine, BoxPN, CactusVPN, EasyHideIP, FlowVPN, Tor, Trust.Zone, Zoogvpn"
+3462,HINET Data Communication Business Group,13,6,"FlowVPN, Slickvpn, Tor, TorGuard, Vpnarea, Windscribe"
+29066,VELIANET-AS velia.net Internetdienste GmbH,13,3,"CyberGhost, ExpressVPN, NetShade"
+29802,HVC-AS,13,6,"GhostPath, Slickvpn, Tor, VPN.ac, VPNUK, Windscribe"
+45382,EHOSTIDC-AS-KR Hostcenter,13,9,"Anonine, BoxPN, EasyHideIP, FastestVPN, FlowVPN, Surfshark, SwitchVPN, Tor, Vpnht"
+49367,ASSEFLOW,13,7,"AnonymousVPN, Ovpn, Smartdnsproxy, SwitchVPN, TunnelBear, VPNUK, Zoogvpn"
+198890,MADCOM-ASN,13,2,"NordVPN, Windscribe"
+36666,GTCOMM,12,10,"Anonine, BoxPN, EasyHideIP, Froot, GhostPath, Hide.me, Slickvpn, Slickvpncore, Trust.Zone, Vpntunnel"
+3170,VELOXSERV,11,3,"AzireVPN, FastestVPN, Mullvad"
+15626,GF-UA,11,4,"Bulletvpn, KeepSolid VPN Unlimited, Tor, WorldVPN"
+21130,IOMART-IE,11,5,"Anonine, BoxPN, EasyHideIP, VPNSecure, VPNUK"
+31034,ARUBA-ASN,11,4,"Bulletvpn, CactusVPN, KeepSolid VPN Unlimited, WorldVPN"
+33083,AXCELX-NET,11,4,"GhostPath, Slickvpn, Tor, Windscribe"
+61138,ZAPPIE-HOST-AS Zappie Host,11,5,"FlowVPN, KeepSolid VPN Unlimited, Safervpn, Tor, Vpnht"
+199524,GCORE,11,6,"CactusVPN, FlowVPN, IVPN, Ivacy, PrivateVPN, Purevpn"
+31103,KEYWEB-AS,10,2,"Ovpn, Tor"
+59729,ITL-BG,10,5,"AnonymousVPN, Bulletvpn, Ra4w, Tor, WorldVPN"
+7040,NETMINDERS,9,3,"Slickvpn, SwitchVPN, VPN.ac"
+8473,BAHNHOF,9,6,"GhostPath, Integrityvpn, ProtonVPN, Slickvpn, Tor, VPNSecure"
+9318,SKB-AS SK Broadband Co Ltd,9,3,"FlowVPN, VPN Gate, Windscribe"
+23959,OWL-AS-AP Owl Limited,9,2,"AzireVPN, Mullvad"
+24768,ALMOUROLTEC,9,6,"FlowVPN, IVPN, PrivateVPN, TorGuard, VPN.ac, Vpnarea"
+37153,xneelo,9,7,"FastestVPN, FlowVPN, KeepSolid VPN Unlimited, PrivateVPN, Safervpn, Vpnarea, Zoogvpn"
+45102,"ALIBABA-CN-NET Alibaba US Technology Co., Ltd.",9,2,"Tor, WorldVPN"
+60458,ASN-XTUDIONET,9,3,"Anonine, BoxPN, EasyHideIP"
+62563,AS-GLOBALTELEHOST,9,7,"Anonine, Astrill, BoxPN, EasyHideIP, Froot, TorGuard, Vpntunnel"
+132335,LEAPSWITCH-IN-AS-AP LEAPSWITCH NETWORKS PRIVATE LIMITED,9,3,"GhostPath, Slickvpn, Windscribe"
+200698,GLOBALHOST-BOSNIA-AS,9,4,"KeepSolid VPN Unlimited, ProtonVPN, Surfshark, Windscribe"
+4213,EVOCATIVE-GLOBAL,8,2,"CyberGhost, Private Internet Access"
+7979,SERVERS-COM,8,8,"GhostPath, HideIPVPN, PrivateVPN, ProtonVPN, Slickvpn, Slickvpncore, SwitchVPN, TorGuard"
+23470,RELIABLESITE,8,6,"Astrill, Bulletvpn, GhostPath, Slickvpn, Slickvpncore, Vpnarea"
+29691,NINE,8,7,"Bulletvpn, GhostPath, PhantomPeer, Proxpn, Safervpn, Slickvpn, Tor"
+30633,LEASEWEB-USA-WDC,8,6,"Bulletvpn, Cryptostorm, FastestVPN, HideIPVPN, Purevpn, Tor"
+34081,SERVER24-AS INCUBATEC GmbH - Srl,8,3,"Anonine, BoxPN, EasyHideIP"
+50979,ITL-LV,8,4,"Bulletvpn, FlowVPN, Trust.Zone, WorldVPN"
+61317,ASDETUK www.heficed.com,8,6,"AnonymousVPN, Bulletvpn, Smartdnsproxy, SwitchVPN, Trust.Zone, VPN.ac"
+202425,INT-NETWORK,8,3,"HideIPVPN, Tor, VPN.ac"
+210772,NEWPUSH,8,3,"FlowVPN, Safervpn, Vpnarea"
+396190,LEASEWEB-USA-SEA,8,3,"Cryptostorm, KeepSolid VPN Unlimited, VPN.ac"
+6718,NAV NAV Communications,7,2,"AnonymousVPN, Tor"
+6866,CYTA-NETWORK Internet Services,7,2,"PrivateVPN, Windscribe"
+13335,CLOUDFLARENET,7,2,"4eburnet, KevinVPN"
+27176,DATAWAGON,7,2,"Slickvpn, Tor"
+39020,COMVIVE-AS Seville - Spain,7,7,"Bulletvpn, GhostPath, Le VPN, Safervpn, Slickvpn, VPNUK, Vpnarea"
+39326,HSO-GROUP,7,4,"Bulletvpn, GhostPath, Slickvpn, Vpnarea"
+42926,RADORE,7,5,"Anonine, BoxPN, EasyHideIP, Trust.Zone, Vpntunnel"
+48894,OPTIMUS-AS,7,4,"Bulletvpn, GhostPath, KeepSolid VPN Unlimited, Slickvpn"
+59253,LEASEWEB-APAC-SIN-11 LEASEWEB SINGAPORE PTE. LTD.,7,3,"Bulletvpn, Proxpn, VPN.ac"
+397423,TIER-NET,7,3,"GhostPath, Slickvpn, Surfshark"
+2516,KDDI KDDI CORPORATION,6,2,"Slickvpn, VPN Gate"
+18747,IFX18747,6,2,"AzireVPN, PrivateVPN"
+28099,iHosting Servicios Internet Ltda.,6,5,"Bulletvpn, GhostPath, Slickvpn, TorGuard, Vpnarea"
+41652,SAS-SHPV-FRANCE,6,2,"Freedomip, Tor"
+45839,SHINJIRU-MY-AS-AP Shinjiru Technology Sdn Bhd,6,5,"Anonine, BoxPN, CactusVPN, EasyHideIP, Vpntunnel"
+47810,PROSERVICE,6,3,"ExpressVPN, Windscribe, Zoogvpn"
+54643,IDIGITAL,6,6,"Anonine, BoxPN, Bulletvpn, EasyHideIP, Froot, Vpntunnel"
+215540,GCS-AS,6,2,"FlowVPN, Tor"
+268581,QNAX LTDA,6,4,"CactusVPN, IVPN, PrivateVPN, Windscribe"
+400587,RYAMER,6,3,"AzireVPN, Tor, Windscribe"
+3236,SERVER server.ua,5,5,"AzireVPN, CactusVPN, IVPN, PrivateVPN, Trust.Zone"
+7203,LEASEWEB-USA-SFO,5,3,"Astrill, KeepSolid VPN Unlimited, VPN.ac"
+8280,SYNAPSECOM-AS SYNAPSECOM TELECOMS S.A.,5,3,"Bulletvpn, GhostPath, KeepSolid VPN Unlimited"
+12389,ROSTELECOM-AS PJSC Rostelecom. Technical Team,5,2,"VPN Gate, VPNObratno"
+16247,"M247-UK M247 UK Ltd, trading as M247",5,4,"Cryptostorm, Goosevpn, IVPN, Trust.Zone"
+18978,ENZUINC-,5,3,"Getflix, KeepSolid VPN Unlimited, Smartdnsproxy"
+26383,ASNET,5,3,"FlowVPN, Tor, WorldVPN"
+30860,YURTEH-AS,5,3,"AnonymousVPN, Hotspotshield, Tor"
+30900,WEBWORLD-AS ta Web World Ireland,5,5,"Astrill, Bulletvpn, OysterVPN, VPNUK, Vpnarea"
+33387,NOCIX,5,5,"FlowVPN, GhostPath, Hide.me, Slickvpn, VPNUK"
+34989,SERVETHEWORLD-AS,5,5,"Getflix, IVPN, Safervpn, Smartdnsproxy, VPN.ac"
+39798,MIVOCLOUD,5,2,"ProtonVPN, Ra4w"
+40156,THEOPT-HOU,5,3,"GhostPath, KeepSolid VPN Unlimited, Slickvpn"
+42237,W1N,5,2,"SwitchVPN, Tor"
+42422,SECURITYNET-AS,5,3,"FlowVPN, GhostPath, Slickvpn"
+43513,NANO-AS,5,3,"CCrypto VPN, Ra4w, Surfshark"
+59711,HZ-EU-AS,5,3,"KeepSolid VPN Unlimited, Tor, Trust.Zone"
+62904,AS62904 - Eonix Corporation,5,5,"Anonine, BoxPN, EasyHideIP, Froot, Vpntunnel"
+197648,CL8ASN1,5,4,"FlowVPN, PrivateVPN, Safervpn, Tor"
+200019,ALEXHOST,5,3,"CactusVPN, Cryptostorm, Tor"
+202759,FAIRYHOSTING,5,6,"Bulletvpn, FlowVPN, GhostPath, PrivateVPN, Slickvpn, Zoogvpn"
+206991,IXIR,5,5,"Bulletvpn, FastestVPN, OysterVPN, VPNUK, Vpnarea"
+215730,H2NEXUS-AS,5,2,"FlowVPN, SotaVPN"
+1257,TELE2,4,3,"Ivacy, ProtonVPN, Purevpn"
+3786,LGDACOM LG DACOM Corporation,4,2,"VPN Gate, Windscribe"
+6461,ZAYO-6461,4,2,"CyberGhost, Private Internet Access"
+6939,HURRICANE,4,4,"Astrill, Cryptostorm, NetShade, Tor"
+19148,LEASEWEB-USA-PHX,4,3,"Astrill, Ivacy, Purevpn"
+19318,IS-AS-1,4,2,"Tor, VPN.ac"
+30083,AS-30083-US-VELIA-NET,4,3,"KeepSolid VPN Unlimited, Surfshark, VPN.ac"
+36351,SOFTLAYER,4,5,"Astrill, GhostPath, Hide.me, Slickvpn, Slickvpncore"
+43317,VEESP-AS,4,2,"Windscribe, WorldVPN"
+47987,DELTAHOST-KYIV,4,4,"FlowVPN, GhostPath, Slickvpn, VPNSecure"
+48031,XSERVERCLOUD,4,4,"AnonymousVPN, FastestVPN, IVPN, KeepSolid VPN Unlimited"
+53055,DIMENOC SERVICOS DE INFORMATICA LTDA,4,3,"GhostPath, Slickvpn, Vpnarea"
+53363,TANGRAM-CANADA-INC,4,2,"AnonymousVPN, WorldVPN"
+134094,"SERVERFIELD-AS Serverfield Co., Ltd.",4,4,"GhostPath, Hotspotshield, Slickvpn, Windscribe"
+153003,LACHANSO-VN Digital Shield Technology Company Limited,4,2,"Tor, Windscribe"
+205544,LEASEWEB-UK-LON-11,4,3,"Bulletvpn, NetShade, VPN.ac"
+206264,AMARUTU-TECHNOLOGY,4,4,"Ivacy, Purevpn, Tor, Trust.Zone"
+212336,BYTEVIRTLLC,4,2,"FlowVPN, Zoogvpn"
+395954,LEASEWEB-USA-LAX,4,3,"KeepSolid VPN Unlimited, Le VPN, OysterVPN"
+3790,RADIOGRAFICA COSTARRICENSE,3,3,"PrivateVPN, Proxpn, Tor"
+8849,MELBICOM-EU-AS Melbikomas UAB,3,3,"BTGuard, FlowVPN, Zoogvpn"
+9678,HOSTINGINSIDE HostingInside LTD.,3,4,"GhostPath, PrivateVPN, ProtonVPN, Slickvpn"
+14956,ROUTERHOSTING,3,2,"MoriVPN, Tor"
+20454,SSASN2,3,4,"FlowVPN, GhostPath, Slickvpn, Slickvpncore"
+21472,SERVERHOUSE,3,2,"GhostPath, Slickvpn"
+22439,PERFECT-INTERNATIONAL,3,2,"Astrill, FlowVPN"
+25198,ZETSERVERS ZetServers.com - Unmetered Cloud and Dedicated Servers Provider,3,2,"CactusVPN, TorGuard"
+32181,ASN-GIGENET,3,2,"Astrill, KevinVPN"
+36007,KAMATERA,3,2,"FlowVPN, VPNSecure"
+43641,SOLLUTIUM-NL,3,2,"Hide.me, Tor"
+44709,CLOUDWEBMANAGE-,3,3,"FlowVPN, Ra4w, VPNSecure"
+46261,QUICKPACKET,3,3,"GhostPath, Slickvpn, Slickvpncore"
+52469,Offshore Racks S.A,3,3,"FlowVPN, GhostPath, Slickvpn"
+56322,SERVERASTRA-AS,3,5,"GhostPath, Slickvpn, Slickvpncore, Tor, Zoogvpn"
+56694,SMARTAPE,3,2,"CactusVPN, HideIPVPN"
+59787,WEBHS WEBSP LDA,3,4,"FastestVPN, GhostPath, Slickvpn, Surfshark"
+59895,BINARYRACKS-AS,3,3,"FlowVPN, Ra4w, Vpnarea"
+61102,INTERHOST,3,4,"GhostPath, Slickvpn, Vpnarea, Zoogvpn"
+62296,VITALNG,3,3,"GhostPath, Slickvpn, Slickvpncore"
+210329,CLOUDWEBMANAGE-UK-1,3,2,"FlowVPN, VPNSecure"
+212477,ROYALE-AS,3,2,"KevinVPN, Tor"
+213035,AS-SERVERION Serverion B.V.,3,2,"Getflix, Smartdnsproxy"
+214677,DELUXHOST,3,2,"KevinVPN, Tor"
+399646,DARTNODE,3,2,"KevinVPN, Tor"
+3741,IS,2,2,"Bulletvpn, Vpnarea"
+6364,ATLANTIC-NET-1,2,3,"Getflix, HideIPVPN, Smartdnsproxy"
+8075,MICROSOFT-CORP-MSN-AS-BLOCK,2,2,"VPN Gate, Vpnarea"
+14586,NUCLEARFALLOUT-CHI,2,2,"CactusVPN, LimeVPN"
+15440,BALTNETA Customers AS,2,2,"AnonymousVPN, FlowVPN"
+16125,CHERRYSERVERS1-AS,2,2,"VPN.ac, Vpnarea"
+24806,"INTERNET-CZ Ktis 2, 384 03 Ktis",2,2,"SwitchVPN, Vpnarea"
+27323,SERVERSTADIUM,2,2,"KeepSolid VPN Unlimited, Safervpn"
+29302,HSI-EUROPE,2,3,"GhostPath, NetShade, Slickvpncore"
+30736,ASERGO-AS,2,3,"Getflix, Smartdnsproxy, Vpnht"
+32374,NUCLEARFALLOUT-LAX,2,2,"CactusVPN, LimeVPN"
+34971,PDDA-AS,2,3,"GhostPath, Slickvpn, Slickvpncore"
+36236,NETACTUATE,2,3,"GhostPath, Slickvpn, Tor"
+41075,ATW-AS,2,2,"Ra4w, Tor"
+42160,LCPDCO LCP AS dc oostkamp,2,2,"Slickvpn, SwitchVPN"
+44066,DE-FIRSTCOLO firstcolo.net,2,2,"KevinVPN, Slickvpn"
+45146,RAJASA-AS-ID-AP PT. Raja Sepadan Abadi,2,3,"GhostPath, Slickvpn, Vpnarea"
+46015,EXABYTES-AS-AP Exa Bytes Network Sdn.Bhd.,2,2,"GhostPath, Slickvpn"
+50867,ORG-LVA15-AS,2,2,"Vpnarea, Vpnht"
+52173,MAKONIX,2,2,"AnonymousVPN, Ra4w"
+56803,AS-DATASOURCE,2,2,"Hide.me, Tor"
+58940,DEDAUS-AS-AP Dedicated Servers Australia,2,2,"GhostPath, Slickvpn"
+58955,"BANGMODENTERPRISE-TH Bangmod Enterprise Co., Ltd.",2,2,"AzireVPN, PrivateVPN"
+59432,GINERNET,2,2,"GhostPath, Slickvpn"
+62217,VOOSERVERS,2,2,"GhostPath, Slickvpn"
+63452,VELOCIHOST,2,3,"GhostPath, Slickvpn, Slickvpncore"
+137373,IDNIC-SUITEN-AS-ID PT. SUITEN INOVASI SUKSES,2,2,"AzireVPN, ProtonVPN"
+138199,TRANSATEL1-AS-AP Transatel,2,3,"GhostPath, Slickvpn, SwitchVPN"
+197328,ISTANBULDC1,2,2,"Hide.me, Vpnarea"
+198203,ASN-ROUTELABEL,2,2,"GhostPath, Slickvpn"
+201011,CORE-BACKBONE CORE-BACKBONE GMBH GLOBAL NETWORK,2,3,"FlowVPN, GhostPath, Slickvpn"
+201924,LERTAS-AS,2,2,"PrivateVPN, TorGuard"
+205053,AWEB-ASN,2,2,"Bulletvpn, GhostPath"
+209378,INIOS-AS,2,2,"Ivacy, Purevpn"
+212531,INTERNETO-VIZIJA,2,2,"HideIPVPN, PrivateVPN"
+329184,Host-Africa-AS2,2,2,"AnonymousVPN, Tor"
+329268,SS7-AS,2,2,"FlowVPN, Vpnarea"
+399471,AS-SERVERION,2,2,"Getflix, Smartdnsproxy"
+400475,NUCLEARFALLOUT-DAL,2,2,"CactusVPN, LimeVPN"
+3842,RAMNODE,1,2,"GhostPath, Slickvpn"
+6428,CDM,1,2,"GhostPath, Slickvpn"
+10297,ENET-2,1,2,"GhostPath, Slickvpn"
+10929,ESTRUXTURE-QC-10929,1,3,"GhostPath, Slickvpn, Slickvpncore"
+12400,PARTNER-AS,1,2,"GhostPath, Slickvpn"
+21581,M5HOSTING,1,2,"GhostPath, Slickvpn"
+29580,A1BG_RSG A1 EAD,1,2,"GhostPath, Slickvpn"
+31122,DIGIWEB-AS,1,2,"GhostPath, Slickvpn"
+31863,DACEN-2,1,2,"GhostPath, Slickvpn"
+36114,VERSAWEB-ASN,1,3,"GhostPath, Slickvpn, Slickvpncore"
+45032,FABIT-AS,1,2,"GhostPath, Slickvpn"
+45413,SERVENET-AS-TH-AP ServeNET Solution Limited Partnership,1,2,"GhostPath, Slickvpn"
+47521,IPHOST .GR IpDomain,1,2,"Getflix, Smartdnsproxy"
+52201,TCTEL,1,2,"GhostPath, Slickvpn"
+199319,VOICE-NET-AS,1,2,"GhostPath, Slickvpn"
+213934,IPV1-SIA-AS,1,2,"GhostPath, Slickvpn"
